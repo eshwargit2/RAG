@@ -244,7 +244,7 @@ if "vector_db" in st.session_state:
 
     st.divider()
 
-    st.subheader("💬 Ask Questions About Your PDF")
+    st.subheader("Ask Questions About Your PDF")
 
     st.caption(
         f"Currently loaded: {st.session_state['pdf_name']}"
@@ -293,7 +293,7 @@ if "vector_db" in st.session_state:
                             relevant_docs
                         )
 
-                        st.subheader("🤖 Answer")
+                        st.subheader("Answer")
 
                         st.write(answer)
 
@@ -305,7 +305,7 @@ if "vector_db" in st.session_state:
                             )
                         )
 
-                        st.subheader("📄 Source Pages")
+                        st.subheader("Source Pages")
 
                         st.write(
                             ", ".join(
