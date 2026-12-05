@@ -21,7 +21,7 @@ from langchain_chroma import Chroma
 
 # 1. Page Configuration
 st.set_page_config(
-    page_title="AI Document Chatbot",
+    page_title="RAG Based Document Chatbot",
     page_icon="📚",
     layout="wide"
 )
